@@ -90,6 +90,15 @@
       "image": "https://projectivylauncher.com/assets/plugins/booru.jpg"
     },
     {
+      "name": "Minimalistic Wallpaper for Projectivity",
+      "category": "Wallpaper Plugin",
+      "url": "https://github.com/DenverCoder1/projectivity-plugin-minimalistic-wallpaper/releases/latest/download/minimalistic-wallpaper.apk",
+      "package": "tv.projectivy.plugin.wallpaperprovider.minimalistic",
+      "downloader": "6726681",
+      "description": "Over 300 curated, high-quality minimalistic wallpapers from minimalistic-wallpaper.demolab.com",
+      "image": "https://github.com/user-attachments/assets/0c95a424-8a72-4b02-99a6-07edfb448f6c"
+    },
+    {
       "name": "Projectivy Icon Pack",
       "category": "Icon Pack",
       "url": "https://github.com/SicMundus86/ProjectivyIconPack/releases/download/1.1.9/Projectivy_Icon_Pack_1.1.9.apk",
