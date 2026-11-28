@@ -99,6 +99,13 @@
       "image": "https://github.com/user-attachments/assets/0c95a424-8a72-4b02-99a6-07edfb448f6c"
     },
     {
+      "name": "Home Shuffle Wallpapers",
+      "category": "Wallpaper Plugin",
+      "url": "https://github.com/Mars-Wave/projectivy-random-wallpapers-plugin/releases/latest/download/projectivy-random-wallpapers-plugin.apk",
+      "package": "tv.homeshuffle.wallpaper",
+      "description": "Shows a new picture from a local folder every time you return to the home screen. Goes through all your pictures in shuffled order before repeating."
+    },
+    {
       "name": "Projectivy Icon Pack",
       "category": "Icon Pack",
       "url": "https://github.com/SicMundus86/ProjectivyIconPack/releases/download/1.1.9/Projectivy_Icon_Pack_1.1.9.apk",
