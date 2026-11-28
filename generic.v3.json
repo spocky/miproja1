@@ -2,8 +2,8 @@
   "product": "Projectivy Launcher",
   "author": "Spocky",
   "version": 4,
-  "releaseDate": "2026-11-02T00:00:00.000Z",
-  "toolsUrl": "https://github.com/spocky/miproja1/releases/download/4.73/ProjectivyLauncher-4.73-c98-xda-release.apk",
+  "releaseDate": "2026-11-24T00:00:00.000Z",
+  "toolsUrl": "https://github.com/spocky/miproja1/releases/download/4.74/ProjectivyLauncher-4.74-c101-xda-release.apk",
   "installPackages": [
     {
       "name": "Overflight",
@@ -88,6 +88,15 @@
       "package": "nl.kurocon.plugin.wallpaperprovider.booru",
       "description": "This is a Projectivy Plugin that allows you to set a wallpaper from a Booru imageboard.",
       "image": "https://projectivylauncher.com/assets/plugins/booru.jpg"
+    },
+    {
+      "name": "Minimalistic Wallpaper for Projectivity",
+      "category": "Wallpaper Plugin",
+      "url": "https://github.com/DenverCoder1/projectivity-plugin-minimalistic-wallpaper/releases/latest/download/minimalistic-wallpaper.apk",
+      "package": "tv.projectivy.plugin.wallpaperprovider.minimalistic",
+      "downloader": "6726681",
+      "description": "Over 300 curated, high-quality minimalistic wallpapers from minimalistic-wallpaper.demolab.com",
+      "image": "https://github.com/user-attachments/assets/0c95a424-8a72-4b02-99a6-07edfb448f6c"
     },
     {
       "name": "Projectivy Icon Pack",
