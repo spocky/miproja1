@@ -88,6 +88,14 @@
       "url": "https://github.com/Mars-Wave/projectivy-random-wallpapers-plugin/releases/latest/download/projectivy-random-wallpapers-plugin.apk",
       "package": "tv.homeshuffle.wallpaper",
       "description": "Shows a new picture from a local folder every time you return to the home screen. Goes through all your pictures in shuffled order before repeating."
+    },
+    {
+      "name": "Video Wallpaper for Projectivy Launcher",
+      "url": "https://github.com/VideoWallpaperPL/projectivy-video-wallpaper/releases/download/v0.8/video-wallpaper-v0.8.apk",
+      "package": "io.projectyt.spike",
+      "downloader": "7538645",
+      "description": "Turn YouTube clips into Projectivy wallpapers. Preview and trim clips, then select one or more saved videos directly on Android TV.",
+      "image": "https://i.redd.it/llzvquwlhb4i1.png"
     }
   ]
 }
