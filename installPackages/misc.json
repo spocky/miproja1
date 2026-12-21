@@ -42,6 +42,13 @@
       "name": "Notifications for Android Tv",
       "package": "de.cyberdream.androidtv.notifications.google",
       "googleplay": true
+    },
+    {
+      "name": "Keycede",
+      "url": "https://github.com/jonnevuorela/keycede/releases/latest/download/keycede.apk",
+      "package": "dev.jonnevuorela.keycede",
+      "description": "Remap spare buttons on an Android TV remote to open the apps you choose.",
+      "image": "https://raw.githubusercontent.com/jonnevuorela/keycede/main/docs/keycede.webp"
     }
   ]
 }
